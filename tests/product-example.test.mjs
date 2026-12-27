@@ -22,3 +22,13 @@ test("metals use nonnegative microgram quantities within the example chart scale
   assert.deepEqual(exampleMetals.map(m => m.name), ["Lead", "Cadmium", "Mercury", "Arsenic"]);
   assert.ok(exampleMetals.every(m => Number.isFinite(m.micrograms) && m.micrograms >= 0 && m.micrograms <= 0.8));
 });
+
+import { profile, isSrtTail, SRT_TAIL_COUNT } from "../lib/profile.mjs";
+
+test("both fictional profiles highlight exactly the five lowest amino acid amounts, not glycine", () => {
+  const expected = ["Tyr", "Met", "His", "Cys", "Trp"];
+  assert.equal(SRT_TAIL_COUNT, 5);
+  assert.deepEqual(profile.filter((_, i) => isSrtTail(i, profile.length)).map(aa => aa[0]), expected);
+  assert.deepEqual(exampleProfile.filter(aa => aa.tail).map(aa => aa.abbr), expected);
+  assert.equal(exampleProfile.find(aa => aa.abbr === "Gly").tail, false);
+});

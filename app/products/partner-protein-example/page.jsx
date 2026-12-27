@@ -2,7 +2,7 @@ import Link from "next/link";
 import ProductSummary from "@/components/ProductSummary";
 export const metadata = {
   title: "Partner Protein | Example Product Summary",
-  description: "A fictional example of a brand-selected product summary reached through a packaging QR code.",
+  description: "A fictional example of selected product findings reached through a packaging QR code.",
   robots: { index: false, follow: false },
 };
 export default function ExampleProductPage() {

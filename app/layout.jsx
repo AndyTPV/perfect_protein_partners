@@ -2,11 +2,11 @@ import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "../styles/globals.css";
-const description = "Explore finished-product amino acid testing, clear interpretation and qualification for the Perfect Protein Partners seal.";
+const description = "Independent protein evaluation, comprehensive objective laboratory reporting and conditional seal approval from Perfect Protein Partners.";
 export const metadata = {
   metadataBase: new URL("https://www.perfectproteinpartners.com"),
   robots: process.env.VERCEL_ENV === "production" ? { index: true, follow: true } : { index: false, follow: false },
-  title: { default: "Perfect Protein Partners | Product Knowledge. Earned Recognition.", template: "%s | Perfect Protein Partners" }, description,
+  title: { default: "Perfect Protein Partners | Independent Evaluation. Earned Recognition.", template: "%s | Perfect Protein Partners" }, description,
   openGraph: { title: "Perfect Protein Partners", description, siteName: "Perfect Protein Partners", type: "website", locale: "en_US" },
   twitter: { card: "summary_large_image", title: "Perfect Protein Partners", description },
 };

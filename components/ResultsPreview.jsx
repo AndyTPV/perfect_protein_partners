@@ -5,15 +5,15 @@ import ReportBrand from "@/components/ReportBrand";
 const tabs = [
  { name: "The profile", title: "Know what’s inside.", description: "See how individual amino acids contribute to the overall protein profile." },
  { name: "The interpretation", title: "Put the facts in context.", items: [
-   ["PPP evaluation", "Understand how your amino acid profile relates to PPP’s evaluation and star-rating system."],
-   ["Optional metals review", "Review metals-testing results in the context of serving size and product use."],
-   ["Product strengths and priorities", "Identify strengths in the measured profile and areas worth exploring further."]
+   ["PPP evaluation", "Understand how measured composition and calculated findings relate to the applicable evaluation criteria."],
+   ["Additional laboratory findings", "Where included in the agreed scope, review metals quantities with their reporting basis and limitations."],
+   ["Measured versus calculated results", "Distinguish the laboratory measurements from PPP’s calculations and interpretation."]
  ] },
- { name: "The business picture", title: "Choose what comes next.", items: [
-   ["Amino acid profile improvement", "Explore formulation adjustments that could bring your profile closer to PPP’s complementary amino acid target."],
-   ["Raw-material cost opportunities", "Assess ingredient combinations and potential cost efficiencies alongside protein-profile goals."],
-   ["Relevant product comparisons", "Put your findings alongside relevant competing products to inform development decisions."],
-   ["Future product development", "Use the analysis to prioritize reformulation opportunities and new product ideas."]
+ { name: "The seal decision", title: "Understand the outcome.", items: [
+   ["Product-specific evaluation", "The decision relates to the submitted product and agreed scope."],
+   ["Applicable criteria", "Recognition depends on the findings meeting the criteria, not on payment."],
+   ["Report for every applicant", "Receive the analytical findings and qualification outcome regardless of approval."],
+   ["Authorized recognition", "Where a seal is awarded, its tier and use must accurately represent the evaluation."]
  ] },
 ];
 export default function ResultsPreview() {

@@ -9,20 +9,20 @@ test("links from the private walkthrough still reach the resolved topics", () =>
   .map(section => [page, section.id, section.legacyAnchor]));
  assert.deepEqual(targets, [
   ["seal", "packaging", "ppp-a02"],
-  ["opportunities", "srt", "ppp-a06"],
+  ["testing", "srt", "ppp-a06"],
   ["about", "our-story", "ppp-a08"],
   ["about", "people", "ppp-a09"],
  ]);
 });
 test("merged page redirects lead to existing section anchors", async () => {
  const redirects = await nextConfig.redirects();
- assert.deepEqual(redirects.map(r => r.source).sort(), ["/process", "/transparency"]);
+ assert.deepEqual(redirects.map(r => r.source).sort(), ["/opportunities", "/process", "/transparency"]);
  for (const rule of redirects) {
   const [page, anchor] = rule.destination.slice(1).split("#");
   assert.ok(pages[page]?.sections.some(s => s.id === anchor), rule.destination);
   assert.equal(rule.permanent, true);
  }
- assert.ok(!pages.process && !pages.transparency);
+ assert.ok(!pages.process && !pages.transparency && !pages.opportunities);
 });
 test("supporting page section anchors are unique", () => {
  for (const [name, page] of Object.entries(pages)) {

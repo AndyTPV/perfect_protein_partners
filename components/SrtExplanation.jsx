@@ -1,7 +1,9 @@
+import { SRT_TAIL_COUNT } from "@/lib/profile.mjs";
+
 // Relative amounts for the shared part of both illustrative profiles.
 const leadingAmounts = [100, 78, 67, 60, 53, 48, 44, 41, 38, 35, 33, 32, 31];
 const firstTailAmount = 30;
-const tailLength = 5;
+const tailLength = SRT_TAIL_COUNT;
 const barStep = 16;
 const barWidth = 12;
 const baseline = 107;
@@ -55,8 +57,8 @@ export default function SrtExplanation() {
         <p className="srt-figure-note">Tail drop shows how far the lowest amino acid falls below the fifth-lowest. Only the final five amounts differ between these examples.</p>
       </figure>
       <h3 className="srt-mps-heading">Why does PPP study the tail?</h3>
-      <p>Muscle protein synthesis (MPS) is how the body builds new muscle proteins. PPP is interested in what happens after that process starts. When enough leucine and other essential amino acids are available, could a more even tail help sustain MPS longer after resistance exercise?</p>
-      <p>PPP believes this approach is worth investigating for its potential value to muscle protein synthesis. Our model shows how targeted adjustments can create a more balanced amino acid profile and guide formulations designed to support this process.</p>
+      <p>PPP examines the distribution of the lowest measured amino acid amounts as part of its analysis of protein composition. The tail shape describes the distribution of those amounts.</p>
+      <p>The relationship between these compositional patterns and physiological outcomes such as muscle protein synthesis remains a research question. These examples do not demonstrate an effect on MPS or establish how long it lasts.</p>
     </>
   );
 }

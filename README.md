@@ -1,34 +1,31 @@
-# PPP website redesign — review branch
+# PPP website — Phase 2 review
 
-The approved homepage leads to six primary pages: Home, The seal, Testing & results, Consulting & formulation, About PPP and Contact. The working branch is `redesign/website-overhaul`; production remains on `main`.
+This preview preserves the established site design while focusing on independent protein evaluation, comprehensive objective reporting for every applicant and conditional product-specific seal approval.
 
 ## Run
 
 ```sh
 npm ci
-npm run dev
 npm test
+npm run lint
 npm run build
+npm start
 ```
 
-## Private walkthrough references
+## Routes and examples
 
-The decisions from Andy’s walkthrough are recorded in `docs/andy-review.md`. Its original fragment links still open the corresponding sections. The four review markers have been retired.
+Primary pages: Home, The PPP seal, Evaluation & reporting, About PPP and Evaluation enquiry. The retired consulting route `/opportunities` redirects to `/testing#srt`. Existing `/process` and `/transparency` redirects and legacy section anchors remain. `/review` remains a not-found page.
 
-## Navigation and examples
+The packaging QR opens a native dialog on click and the same summary at `/products/partner-protein-example` on scan. The QR uses the current browser origin; its server fallback uses the current deployment origin if available. The example has noindex metadata and is unlisted; noindex is not an access-control mechanism. Vercel Preview authentication may require access on the scanning device.
 
-`/process` permanently redirects to `/testing#how-it-works`. `/transparency` permanently redirects to `/seal#product-transparency`. Current navigation links directly to the consolidated destinations. `/opportunities` remains the stable URL for Consulting & formulation.
+All Partner Protein example data and packaging are fictional. The report preview uses mg per 1 g protein; the QR example uses quantities per 100 g product. Both share the same ranked fictional profile, highlight exactly the five lowest quantities and distinguish the illustration from SRT scoring. The QR summary's 96% ratio compares measured amino acid mass with declared protein, not a quality score.
 
-The packaging QR opens a native dialog on click and the same summary at `/products/partner-protein-example` on scan. It encodes the current website origin after hydration. The standalone example has noindex metadata and stays out of the sitemap and main menu. It is unlisted, not access-controlled. Vercel Preview authentication may still require a login when scanning from another device.
+## Enquiries and isolation
 
-All Partner Protein data and packaging are fictional. The report preview uses mg per gram of protein. The QR summary uses quantities per 100 g of product. Its figures and group totals share a tested source in `lib/product-example.mjs`. SRT color grouping illustrates the layout and is not a computed evaluation. The QR SVG has been independently decoded during development.
+The form only calls Turnstile and Resend when `VERCEL_ENV=production`. Local and Vercel Preview builds validate enquiries without sending email. Preview robots block indexing, metadata uses noindex/nofollow and Analytics runs only in production. Use fictional details when testing.
 
-## Enquiries
+Production requires `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY`. Configure values in Vercel, never in source. The existing production delivery and challenge configuration are unchanged.
 
-The form only calls Turnstile and Resend when `VERCEL_ENV=production`. Local and Vercel Preview builds validate an enquiry and show a preview response without sending or storing a message.
+## Review status
 
-Production uses `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY`. Configure values in Vercel, never in source. Real contact delivery and production challenge configuration require an authorized release check.
-
-## Release status
-
-This is a draft review checkpoint. No production merge, promotion or domain switch is authorized by the review workflow. Keep the company identity distinct from product-specific star ratings. Testing scope, contextual limitations and cost uncertainty are explained on their relevant pages.
+The earlier walkthrough in `docs/andy-review.md` is retained as historical context; the revised business scope supersedes earlier consulting-related decisions. Exact evaluation criteria, lab arrangements, reassessment, public verification/disclosure policy, reporting scope and scientific claims still require final review. No merge, production promotion or domain switch is authorized by the preview workflow.

@@ -1,4 +1,6 @@
-# Private website walkthrough reference
+# Historical website walkthrough reference
+
+**Phase 2 note (December 2026):** This earlier walkthrough is historical. The independent evaluation and seal-approval model supersedes its consulting-related directions. For the current preview, the SRT explanation is at `/testing#srt`; the legacy route redirects there. The existing reassessment policy is retained for review. This record does not approve the revised preview.
 
 Andy and Wesley reviewed the four remaining topics. The links below go directly to the resulting sections. Links in the earlier walkthrough also lead to those sections.
 
