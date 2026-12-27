@@ -224,3 +224,21 @@
   .srt-plots { grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 18px 0 16px; }
   .srt-comparison { margin: 20px 0 28px; }
 }
+
+/* Compact FAQ cards: four across on desktop, then two, then one. */
+.faq-section{padding-block:80px}
+.faq-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:36px}
+.faq-heading h2{margin-bottom:0}
+.faq-heading .lead{max-width:440px;margin-bottom:4px}
+.faq-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.faq-grid .faq-card{min-width:0;padding:0;border:1px solid #d5deec;border-radius:6px;background:#ffffffb8;transition:border-color .18s,background .18s}
+.faq-grid .faq-card:hover{border-color:#92aff0;background:#fff}
+.faq-grid .faq-card[open]{border-color:#7d9fec;background:#fff;box-shadow:0 6px 20px #163f8a08}
+.faq-card summary{min-height:112px;padding:22px 20px;gap:16px;line-height:1.5;align-items:flex-start}
+.faq-card summary::after{flex:0 0 16px;line-height:1.1;color:var(--blue);text-align:center}
+.faq-card[open] summary{color:var(--blue)}
+.faq-card summary:focus-visible{outline-offset:3px;border-radius:4px}
+.faq-grid .faq-card p{margin:0 20px 22px;padding-top:16px;border-top:1px solid #e0e7f2;font-size:.875rem;line-height:1.75}
+.faq-more{margin-top:28px}
+@media(max-width:1100px){.faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.faq-heading .lead{max-width:340px}.faq-card summary{min-height:96px}}
+@media(max-width:600px){.faq-section{padding-block:56px}.faq-heading{display:block;margin-bottom:26px}.faq-heading .lead{max-width:none;margin-top:22px;margin-bottom:0}.faq-grid{grid-template-columns:minmax(0,1fr);gap:12px}.faq-card summary{min-height:0;padding:20px}.faq-more{margin-top:24px}}
