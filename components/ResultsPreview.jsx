@@ -6,7 +6,7 @@ const tabs = [
  { name: "The profile", title: "Know what’s inside.", description: "See how individual amino acids contribute to the overall protein profile." },
  { name: "The interpretation", title: "Put the facts in context.", items: [
    ["PPP evaluation", "Understand how measured composition and calculated findings relate to the applicable evaluation criteria."],
-   ["Additional laboratory findings", "Where included in the agreed scope, review metals quantities with their reporting basis and limitations."],
+   ["Amino acid distribution", "See how the individual amino acid amounts are distributed across the profile, including its five lowest amounts."],
    ["Measured versus calculated results", "Distinguish the laboratory measurements from PPP’s calculations and interpretation."]
  ] },
  { name: "The seal decision", title: "Understand the outcome.", items: [

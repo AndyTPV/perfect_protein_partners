@@ -46,7 +46,7 @@ export default function SrtExplanation() {
     <>
       <figure className="srt-comparison">
         <figcaption>
-          <h3>What the last five amino acids reveal</h3>
+          <h3>How the five lowest amounts are distributed</h3>
           <p>Bar height shows the relative amount of each amino acid. Both illustrative profiles use the same scale.</p>
         </figcaption>
         <div className="srt-plots">
@@ -56,9 +56,6 @@ export default function SrtExplanation() {
         <div className="srt-key"><span>Other amino acids</span><span>Final five (SRT)</span></div>
         <p className="srt-figure-note">Tail drop shows how far the lowest amino acid falls below the fifth-lowest. Only the final five amounts differ between these examples.</p>
       </figure>
-      <h3 className="srt-mps-heading">Why does PPP study the tail?</h3>
-      <p>PPP examines the distribution of the lowest measured amino acid amounts as part of its analysis of protein composition. The tail shape describes the distribution of those amounts.</p>
-      <p>The relationship between these compositional patterns and physiological outcomes such as muscle protein synthesis remains a research question. These examples do not demonstrate an effect on MPS or establish how long it lasts.</p>
     </>
   );
 }

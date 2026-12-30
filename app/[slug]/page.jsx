@@ -5,6 +5,7 @@ import CallToAction from "@/components/CallToAction";
 import SealArtwork from "@/components/SealArtwork";
 import SectionNav from "@/components/SectionNav";
 import SrtExplanation from "@/components/SrtExplanation";
+import ProductCategories from "@/components/ProductCategories";
 import ProfileChart from "@/components/ProfileChart";
 import ReportBrand from "@/components/ReportBrand";
 export function generateStaticParams() { return Object.keys(pages).map(slug => ({ slug })); }
@@ -25,6 +26,7 @@ export default async function DetailPage({ params }) {
           <h2 id={section.legacyAnchor}>{section.title}</h2>
           {section.subtitle && <p className="detail-subtitle">{section.subtitle}</p>}
           {(section.paragraphs ?? [section.text]).map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          {section.id === "product-categories" && <ProductCategories />}
           {section.links && (
             <div className="detail-section-links">
               {section.links.map(link => <Link key={link.href} className="text-link" href={link.href}>{link.label}</Link>)}
