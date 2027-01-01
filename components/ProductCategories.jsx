@@ -1,3 +1,4 @@
+import CategoryComparison from './CategoryComparison';
 import ProteinSourceBadge from './ProteinSourceBadge';
 import { sourceColorVariables } from '@/lib/protein-source-palette.mjs';
 import styles from './ProductCategories.module.css';
@@ -16,5 +17,6 @@ export default function ProductCategories() {
     <div className={styles.sourceHeading}><h3>Protein source</h3><span>Applies within either category</span></div>
     <div className={styles.sources}>{sources.map(source => <div className={styles.source} key={source.id} style={sourceColorVariables(source.id)}><ProteinSourceBadge source={source.id} /><p>{source.examples}</p></div>)}</div>
     <p className={styles.note}>Product format alone doesn’t determine the category. PPP confirms protein concentration and source classification, including blends, during evaluation.</p>
+    <CategoryComparison />
   </div>;
 }

@@ -32,6 +32,15 @@ export default async function DetailPage({ params }) {
               {section.links.map(link => <Link key={link.href} className="text-link" href={link.href}>{link.label}</Link>)}
             </div>
           )}
+          {section.secondary && (
+            <div id={section.secondary.id} className="detail-secondary-topic">
+              <h3>{section.secondary.title}</h3>
+              {section.secondary.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+              <div className="detail-section-links">
+                {section.secondary.links.map(link => <Link key={link.href} className="text-link" href={link.href}>{link.label}</Link>)}
+              </div>
+            </div>
+          )}
           {section.id === "srt" && <SrtExplanation />}
         </section>
       ))}
